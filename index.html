@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#141122">
+  <meta name="theme-color" content="#0b1020">
   <meta name="description" content="ChrisPengu's personal portfolio of web development projects, UI/UX, and creative coding.">
   <title>ChrisPengu | Web Developer & Creative Work</title>
   <link rel="icon" href="https://avatars.githubusercontent.com/u/275850880?v=4">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2">
-  <script type="module" src="scene.js?v=2"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script type="module" src="scene.js?v=3"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <div class="opening" id="top">
-    <header class="masthead wrap">
+    <header class="masthead wrap glass">
       <a class="brand" href="#top"><img src="https://avatars.githubusercontent.com/u/275850880?v=4" width="35" height="35" alt="">ChrisPengu</a>
       <nav aria-label="Main navigation">
         <a href="#work">Projects</a>
@@ -27,52 +27,32 @@
     </header>
   </div>
   <main id="main">
-    <section class="opening" aria-labelledby="intro-title">
-    <div class="intro wrap">
-      <div class="intro-copy">
+    <section class="intro wrap" aria-labelledby="intro-title" data-hero>
+      <figure class="hero-art">
+        <div class="hero-image">
+          <img src="aemeath-wallpaper.jpg" alt="Aemeath from Wuthering Waves against a field of blue and pink starlight" width="4080" height="2480" fetchpriority="high">
+        </div>
+        <figcaption class="art-credit glass"><span aria-hidden="true">✦</span> Aemeath <span class="art-game">Wuthering Waves</span></figcaption>
+      </figure>
+      <div class="intro-copy glass">
         <p class="intro-label">Frontend development & UI/UX</p>
         <h1 id="intro-title">Hi, I’m<br>ChrisPengu.</h1>
-        <p>I enjoy building software, especially the part people interact with. I work on web interfaces and have some experience with backend development and databases.</p>
+        <p>I enjoy making web interfaces that feel clear and responsive. I’ve also worked on backend features, databases, and small creative projects in 3D.</p>
         <div class="actions">
-          <a class="button primary" href="#work">Explore my projects</a>
+          <a class="button primary" href="#work">View projects</a>
           <a class="button outline" href="#about">About me</a>
         </div>
       </div>
-      <div class="scene-shell">
-        <div class="scene-stage" data-scene aria-hidden="true">
-          <div class="scene-fallback"><span></span><span></span><span></span></div>
-        </div>
-        <div class="scene-caption">
-          <a href="https://threejs.org/">Three.js study <span aria-hidden="true">↗</span></a>
-          <button type="button" data-motion hidden>Pause motion</button>
-        </div>
-      </div>
-    </div>
+      <button class="motion-control glass" type="button" data-motion aria-pressed="false" hidden>Parallax</button>
     </section>
 
     <section class="work wrap" id="work" aria-labelledby="work-title">
       <div class="section-head">
-        <div><h2 id="work-title">Selected projects</h2><p>Web apps, team coursework, and a browser-based chess project.</p></div>
-        <a class="text-link" href="https://github.com/ChrisPengu?tab=repositories">All repositories <span aria-hidden="true">↗</span></a>
+        <div><h2 id="work-title">Selected projects</h2><p>A closer look at the projects pinned on my GitHub.</p></div>
+        <a class="text-link" href="https://github.com/ChrisPengu#user-profile-frame">GitHub profile <span aria-hidden="true">↗</span></a>
       </div>
       <div class="project-grid">
-        <article class="project">
-          <div class="project-art library"><span aria-hidden="true" class="book-shape"></span><span>Coursework</span></div>
-          <div class="project-copy">
-            <h3><a href="https://github.com/ChrisPengu/Xay-dung-ung-dung-Web-quan-ly-thu-vien-cho-truong-EAUT">EAUT Library <span aria-hidden="true">↗</span></a></h3>
-            <p>A team project that simulates library lending, renewals, and returns. It includes unit, integration, and system tests.</p>
-            <ul class="tags" aria-label="Technologies"><li>SvelteKit</li><li>TypeScript</li><li>SQLite</li></ul>
-          </div>
-        </article>
-        <article class="project">
-          <div class="project-art catalog"><span aria-hidden="true" class="catalog-shape"></span><span>Web application</span></div>
-          <div class="project-copy">
-            <h3><a href="https://github.com/ChrisPengu/Xay-dung-ung-dung-web-quan-ly-phat-trien-va-bien-muc-nguon-tai-lieu">DocuCatalog <span aria-hidden="true">↗</span></a></h3>
-            <p>A library catalog that follows acquisition requests from proposal and approval through cataloging and inventory.</p>
-            <ul class="tags" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>MySQL</li></ul>
-          </div>
-        </article>
-        <article class="project">
+        <article class="project glass">
           <div class="project-art player"><span aria-hidden="true" class="record-shape"></span><span>Team project</span></div>
           <div class="project-copy">
             <h3><a href="https://github.com/ChrisPengu/Web-App-Nghe-Nhac-Truc-Tuyen-Odette">Odette <span aria-hidden="true">↗</span></a></h3>
@@ -80,7 +60,15 @@
             <ul class="tags" aria-label="Technologies"><li>React</li><li>Express</li><li>MySQL</li></ul>
           </div>
         </article>
-        <article class="project">
+        <article class="project glass">
+          <div class="project-art vision"><span aria-hidden="true" class="vision-shape"></span><span>Computer vision coursework</span></div>
+          <div class="project-copy">
+            <h3><a href="https://github.com/ChrisPengu/Animal-KNN">Animal-KNN <span aria-hidden="true">↗</span></a></h3>
+            <p>A Python desktop app that classifies images into six animal categories. It extracts features with a CNN and uses K-NN for the final prediction.</p>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>Tkinter</li><li>PyTorch</li><li>K-NN</li></ul>
+          </div>
+        </article>
+        <article class="project glass">
           <div class="project-art chess"><span aria-hidden="true" class="chess-shape" lang="zh">車</span><span>Creative coding</span></div>
           <div class="project-copy">
             <h3><a href="https://github.com/ChrisPengu/Chuong-trinh-mo-phong-co-tuong-bang-Backtracking"><span lang="vi">Kỳ Thập</span> <span aria-hidden="true">↗</span></a></h3>
@@ -88,25 +76,39 @@
             <ul class="tags" aria-label="Technologies"><li>JavaScript</li><li>Canvas 2D</li><li>Backtracking</li></ul>
           </div>
         </article>
+        <article class="project glass">
+          <div class="project-art library"><span aria-hidden="true" class="book-shape"></span><span>Software testing coursework</span></div>
+          <div class="project-copy">
+            <h3><a href="https://github.com/ChrisPengu/Xay-dung-ung-dung-Web-quan-ly-thu-vien-cho-truong-EAUT">EAUT Library <span aria-hidden="true">↗</span></a></h3>
+            <p>A team project that simulates library lending, renewals, and returns. It includes unit, integration, and system tests.</p>
+            <ul class="tags" aria-label="Technologies"><li>SvelteKit</li><li>TypeScript</li><li>SQLite</li></ul>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section class="about wrap" id="about" aria-labelledby="about-title">
+    <section class="about wrap glass" id="about" aria-labelledby="about-title">
       <div>
         <h2 id="about-title">About me</h2>
-        <p>Frontend is my favorite part of software development. I like making layouts feel clear on different screens and refining details like spacing, typography, and how an interface responds to a click.</p>
-        <p>I’ve also worked on server-side features and used relational databases to store and query application data.</p>
+        <p>Frontend is my favorite part of software development. I like refining the layout and the little details that make an interface easier to use. I’ve also worked on backend features and used relational databases to store and query application data.</p>
+        <p>Through university projects, I’ve worked in teams and helped coordinate tasks, keep track of progress, and bring everyone’s work together.</p>
+        <p>Outside of software projects, I enjoy games like <cite>Honkai: Star Rail</cite> and work with 3D tools such as Blender and MikuMikuDance. I currently manage my Virene accounts on YouTube, Facebook, and TikTok, where I share MMD videos.</p>
       </div>
       <dl class="toolkit">
         <div><dt>Frontend</dt><dd>HTML, CSS, TypeScript, JavaScript, React, SvelteKit</dd></div>
         <div><dt>Backend</dt><dd>Node.js, Express, Java, Spring Boot</dd></div>
         <div><dt>Data & tools</dt><dd>MySQL, SQLite, Git</dd></div>
+        <div><dt>3D & motion</dt><dd>Blender, MikuMikuDance</dd></div>
       </dl>
     </section>
 
-    <section class="elsewhere wrap" id="virene" aria-labelledby="virene-title">
-      <h2 id="virene-title">Elsewhere</h2>
-      <p>I also share MikuMikuDance videos as <strong>Virene</strong> on <a href="https://www.youtube.com/@VireneMMD">YouTube</a> and <a href="https://www.tiktok.com/@virene_mmd">TikTok</a>.</p>
+    <section class="elsewhere wrap glass" id="virene" aria-labelledby="virene-title">
+      <h2 id="virene-title">Virene online</h2>
+      <nav aria-label="Virene’s social accounts">
+        <a href="https://www.youtube.com/@VireneMMD">YouTube</a>
+        <a href="https://www.facebook.com/VireneMMD/">Facebook</a>
+        <a href="https://www.tiktok.com/@virene_mmd">TikTok</a>
+      </nav>
     </section>
   </main>
 
