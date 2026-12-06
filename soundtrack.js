@@ -1,7 +1,7 @@
 const soundtrack = document.querySelector("[data-soundtrack]");
 const player = soundtrack.querySelector("[data-player]");
 const desktop = matchMedia("(min-width: 850px) and (min-height: 420px)");
-const album = "0HYtMQjaD65r8hSGGxvkHj";
+const track = "4HrLfBScwuZRaYYAKrszXp";
 let api;
 let requested = false;
 let controller;
@@ -13,7 +13,7 @@ function mountSpotify() {
   host.append(slot);
   player.append(host);
   api.createController(slot, {
-    uri: `spotify:album:${album}`,
+    uri: `spotify:track:${track}`,
     width: "100%",
     height: 152,
   }, (embed) => {
@@ -22,9 +22,24 @@ function mountSpotify() {
       return;
     }
     controller = embed;
-    host.querySelector("iframe")?.setAttribute("title", "Amphoreus soundtrack on Spotify");
+    host.querySelector("iframe")?.setAttribute("title", "Cyrene Theme by tnbee on Spotify");
     embed.addListener("ready", () => {
       if (soundtrack.open && controller === embed) embed.play();
+    });
+    let previous;
+    let restarting = false;
+    embed.addListener("playback_update", ({ data }) => {
+      if (!soundtrack.open || controller !== embed || !data?.duration) return;
+      const reachedEnd = data.position >= data.duration - 120;
+      const resetAtEnd = data.position === 0 && previous?.position >= data.duration - 1500;
+      const wasPlaying = previous && !previous.isPaused;
+      if (!restarting && wasPlaying && (reachedEnd || resetAtEnd)) {
+        restarting = true;
+        embed.restart();
+      } else if (data.position < 1500 && !data.isPaused) {
+        restarting = false;
+      }
+      previous = data;
     });
   });
 }
@@ -53,8 +68,8 @@ function updatePlayer() {
     requested = false;
     if (!soundtrack.open || player.firstElementChild) return;
     const frame = document.createElement("iframe");
-    frame.src = `https://open.spotify.com/embed/album/${album}?theme=0`;
-    frame.title = "Amphoreus soundtrack on Spotify";
+    frame.src = `https://open.spotify.com/embed/track/${track}?theme=0`;
+    frame.title = "Cyrene Theme by tnbee on Spotify";
     frame.allow = "autoplay; encrypted-media; picture-in-picture";
     player.append(frame);
   });
