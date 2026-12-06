@@ -1,2 +1,5 @@
-# chrispengu.github.io
-Personal portfolio covering web development and creative work as Virene.
+# Portfolio Nguyễn Vũ Mười
+
+Trang giới thiệu dự án web, đồ án nhóm và công việc sáng tạo 3D. Website dùng HTML, CSS và JavaScript, chạy trên GitHub Pages
+
+[Xem portfolio](https://chrispengu.github.io/)
