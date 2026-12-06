@@ -3,42 +3,51 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f4ff">
-  <meta name="description" content="ChrisPengu's portfolio of web projects, UI/UX interests, and MikuMikuDance videos made as Virene.">
+  <meta name="theme-color" content="#141122">
+  <meta name="description" content="ChrisPengu's personal portfolio of web development projects, UI/UX, and creative coding.">
   <title>ChrisPengu | Web Developer & Creative Work</title>
   <link rel="icon" href="https://avatars.githubusercontent.com/u/275850880?v=4">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script type="module" src="scene.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead wrap" id="top">
-    <a class="brand" href="#top"><span aria-hidden="true">C</span>ChrisPengu</a>
-    <nav aria-label="Main navigation">
-      <a href="#work">Projects</a>
-      <a href="#about">About</a>
-      <a href="#virene">Virene</a>
-    </nav>
-    <a class="profile-link" href="https://github.com/ChrisPengu">GitHub <span aria-hidden="true">↗</span></a>
-  </header>
-
+  <div class="opening" id="top">
+    <header class="masthead wrap">
+      <a class="brand" href="#top"><img src="https://avatars.githubusercontent.com/u/275850880?v=4" width="35" height="35" alt="">ChrisPengu</a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Projects</a>
+        <a href="#about">About</a>
+        <a href="#virene">Elsewhere</a>
+      </nav>
+      <a class="profile-link" href="https://github.com/ChrisPengu">GitHub <span aria-hidden="true">↗</span></a>
+    </header>
+  </div>
   <main id="main">
-    <section class="intro wrap" aria-labelledby="intro-title">
+    <section class="opening" aria-labelledby="intro-title">
+    <div class="intro wrap">
       <div class="intro-copy">
         <p class="intro-label">Frontend development & UI/UX</p>
         <h1 id="intro-title">Hi, I’m<br>ChrisPengu.</h1>
         <p>I enjoy building software, especially the part people interact with. I work on web interfaces and have some experience with backend development and databases.</p>
         <div class="actions">
           <a class="button primary" href="#work">Explore my projects</a>
-          <a class="button outline" href="#virene">Meet Virene</a>
+          <a class="button outline" href="#about">About me</a>
         </div>
       </div>
-      <figure class="portrait">
-        <div class="portrait-frame"><img src="https://avatars.githubusercontent.com/u/275850880?v=4" alt="ChrisPengu’s illustrated GitHub avatar" width="460" height="460" fetchpriority="high"></div>
-        <figcaption><span class="portrait-mark" aria-hidden="true">✦</span> ChrisPengu on GitHub</figcaption>
-      </figure>
+      <div class="scene-shell">
+        <div class="scene-stage" data-scene aria-hidden="true">
+          <div class="scene-fallback"><span></span><span></span><span></span></div>
+        </div>
+        <div class="scene-caption">
+          <a href="https://threejs.org/">Three.js study <span aria-hidden="true">↗</span></a>
+          <button type="button" data-motion hidden>Pause motion</button>
+        </div>
+      </div>
+    </div>
     </section>
 
     <section class="work wrap" id="work" aria-labelledby="work-title">
@@ -95,39 +104,15 @@
       </dl>
     </section>
 
-    <section class="creator wrap" id="virene" aria-labelledby="virene-title">
-      <div class="creator-inner">
-        <div class="creator-copy">
-          <p class="creator-label">MMD & social media</p>
-          <h2 id="virene-title">Creating as Virene</h2>
-          <p>I make and publish MikuMikuDance fan videos on YouTube and TikTok. I work on how a clip looks and moves, then share it with credits for the models, motion, and other assets used in each video.</p>
-          <dl class="numbers">
-            <div><dt>24K</dt><dd>YouTube subscribers</dd></div>
-            <div><dt>478</dt><dd>YouTube videos</dd></div>
-          </dl>
-          <p class="source-note">Public YouTube figures checked Dec 5, 2026.</p>
-          <div class="actions">
-            <a class="button creator-button" href="https://www.youtube.com/@VireneMMD">YouTube</a>
-            <a class="button creator-outline" href="https://www.tiktok.com/@virene_mmd">TikTok</a>
-          </div>
-        </div>
-        <div class="releases">
-          <a class="video" href="https://www.youtube.com/shorts/RT44NE0KPrg">
-            <div class="video-media">
-              <img src="https://i.ytimg.com/vi/RT44NE0KPrg/sardefault.jpg?sqp=-oaymwEsCJUDENAFSFqQAgHyq4qpAxsIARUAAIhC2AEB4gEKCBgQAhgGOAFAAbgC8xg=&amp;rs=AOn4CLAygRL8sln-mO-CTDQSV0ao6d3KBg" alt="" width="240" height="270" loading="lazy">
-              <span aria-hidden="true" class="play">▶</span>
-            </div>
-            <div class="video-copy"><strong>Sparxie | Chanel</strong><span>Watch on YouTube Shorts</span></div>
-          </a>
-          <a class="video-text" href="https://www.youtube.com/watch?v=5SDT-uDAR2U">Vita | Pocket Locket <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
+    <section class="elsewhere wrap" id="virene" aria-labelledby="virene-title">
+      <h2 id="virene-title">Elsewhere</h2>
+      <p>I also share MikuMikuDance videos as <strong>Virene</strong> on <a href="https://www.youtube.com/@VireneMMD">YouTube</a> and <a href="https://www.tiktok.com/@virene_mmd">TikTok</a>.</p>
     </section>
   </main>
 
   <footer class="wrap footer">
     <a class="brand" href="#top"><span aria-hidden="true">C</span>ChrisPengu</a>
-    <nav aria-label="Social links"><a href="https://github.com/ChrisPengu">GitHub</a><a href="https://www.youtube.com/@VireneMMD">YouTube</a><a href="https://www.tiktok.com/@virene_mmd">TikTok</a></nav>
+    <nav aria-label="Repository links"><a href="https://github.com/ChrisPengu">GitHub</a><a href="https://github.com/ChrisPengu/chrispengu.github.io">Source code</a></nav>
     <a class="back-top" href="#top">Back to top ↑</a>
   </footer>
 </body>
