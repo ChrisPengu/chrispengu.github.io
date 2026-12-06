@@ -182,7 +182,7 @@ h1 { font-size: clamp(2.45rem, 5vw, 4.25rem); line-height: 1.07; letter-spacing:
   box-shadow: 0 8px 35px #02050e60;
 }
 .soundtrack summary { padding: .55rem .7rem; color: var(--ice); font-size: .81rem; font-weight: 800; cursor: pointer; }
-.soundtrack-player iframe { display: block; width: 100%; height: 200px; border: 0; }
+.soundtrack-player iframe { display: block; width: 100%; height: 152px; border: 0; }
 .soundtrack-credit { padding: .36rem .7rem; font-size: .75rem; }
 body:has(.soundtrack) .footer { padding-bottom: 4.4rem; }
 
