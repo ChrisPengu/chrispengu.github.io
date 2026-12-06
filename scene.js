@@ -59,7 +59,8 @@ function createScene(THREE) {
       clearcoat: 0.72,
       clearcoatRoughness: 0.22,
       iridescence: 0.55,
-      iridescenceThicknessRange: [110, 380],
+      iridescenceThicknessMinimum: 110,
+      iridescenceThicknessMaximum: 380,
     }),
   );
   sculpture.add(knot);
