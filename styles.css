@@ -99,7 +99,6 @@ nav { display: flex; flex-wrap: wrap; gap: .5rem clamp(.9rem, 3vw, 2.1rem); font
   font-weight: 800;
   --glass: #15223fc9;
 }
-.art-credit > span:first-child { color: #e0d3ff; }
 .art-game { color: #d5def4; font-weight: 600; }
 .intro-copy {
   width: min(100%, 32rem);
@@ -130,8 +129,7 @@ h1 { font-size: clamp(2.45rem, 5vw, 4.25rem); line-height: 1.07; letter-spacing:
   cursor: pointer;
   --glass: #15223fc9;
 }
-.motion-control[aria-pressed="true"]::before { content: "✦ "; color: var(--ice); }
-.motion-control[aria-pressed="false"]::before { content: "○ "; color: var(--muted); }
+.motion-control[aria-pressed="true"] { color: var(--ice); border-color: var(--ice); }
 
 .work { padding-block: 3.6rem 3rem; }
 .section-head { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1.4rem; }
