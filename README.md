@@ -1,5 +1,5 @@
 # Portfolio Nguyen Vu Muoi
 
-Trang giới thiệu dự án web, đồ án nhóm và công việc sáng tạo 3D. Website dùng HTML, CSS và JavaScript, chạy trên GitHub Pages
+Trang giới thiệu bản thân cùng các dự án đã làm/tham gia
 
 [Xem portfolio](https://chrispengu.github.io/)
