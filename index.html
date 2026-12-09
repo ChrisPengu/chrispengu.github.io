@@ -10,14 +10,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=7">
-  <script type="module" src="scene.js?v=3"></script>
+  <link rel="stylesheet" href="styles.css?v=8">
+  <script type="module" src="scene.js?v=4"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <div class="opening" id="top">
     <header class="masthead wrap glass">
-      <a class="brand" href="#top"><img src="https://avatars.githubusercontent.com/u/275850880?v=4" width="35" height="35" alt=""><span>Nguyen Vu Muoi</span></a>
+      <a class="brand" aria-label="Nguyen Vu Muoi, back to top" href="#top"><img src="https://avatars.githubusercontent.com/u/275850880?v=4" width="35" height="35" alt=""><span>Nguyen Vu Muoi</span></a>
       <nav aria-label="Main navigation">
         <a href="#work">Projects</a>
         <a href="#about">About</a>
@@ -27,19 +27,19 @@
     </header>
   </div>
   <main id="main">
-    <section class="intro wrap" aria-labelledby="intro-title" data-hero>
+    <section class="intro" aria-labelledby="intro-title" data-hero>
       <figure class="hero-art">
         <div class="hero-image">
-          <img src="aemeath-wallpaper.jpg" alt="Aemeath from Wuthering Waves against a field of blue and pink starlight" width="4080" height="2480" fetchpriority="high">
+          <img src="aemeath-1920.webp" srcset="aemeath-880.webp 880w, aemeath-1920.webp 1920w" sizes="100vw" alt="Aemeath from Wuthering Waves against a field of blue and pink starlight" width="4080" height="2480" fetchpriority="high">
         </div>
         <figcaption class="art-credit glass">Aemeath <span class="art-game">Wuthering Waves</span></figcaption>
       </figure>
-      <div class="intro-copy glass">
-        <p class="intro-label">Frontend development & UI/UX</p>
-        <h1 id="intro-title">Hi, I’m<br><span>Nguyen Vu Muoi</span></h1>
-        <p>I enjoy making web interfaces that feel clear and responsive. I’ve also worked on backend features, databases, and small creative projects in 3D</p>
+      <div class="intro-copy">
+        <p class="intro-label">Web development &amp; UI design</p>
+        <h1 id="intro-title">Nguyen<br>Vu Muoi</h1>
+        <p>I enjoy building web interfaces and exploring how small details change the way they feel</p>
         <div class="actions">
-          <a class="button primary" href="#work">View projects</a>
+          <a class="button primary" href="#work">View projects <span aria-hidden="true">↓</span></a>
           <a class="button outline" href="#about">About me</a>
         </div>
       </div>
@@ -48,36 +48,36 @@
 
     <section class="work wrap" id="work" aria-labelledby="work-title">
       <div class="section-head">
-        <div><h2 id="work-title">Selected projects</h2><p>A closer look at the projects pinned on my GitHub</p></div>
+        <div><h2 id="work-title">Selected projects</h2><p>A selection of my university and personal projects</p></div>
         <a target="_blank" rel="noopener noreferrer" class="text-link" href="https://github.com/ChrisPengu#user-profile-frame">GitHub profile <span aria-hidden="true">↗</span></a>
       </div>
       <div class="project-grid">
-        <article class="project glass">
-          <div class="project-art player"><span aria-hidden="true" class="record-shape"></span><span>Team project</span></div>
+        <article class="project">
+          <div class="project-art player" aria-hidden="true"><i class="record"></i><i class="sleeve"></i></div>
           <div class="project-copy">
             <h3><a target="_blank" rel="noopener noreferrer" href="https://github.com/ChrisPengu/Web-App-Nghe-Nhac-Truc-Tuyen-Odette">Odette <span aria-hidden="true">↗</span></a></h3>
             <p>A music web app with a playback queue, synchronized lyrics, and collaborative playlists</p>
             <ul class="tags" aria-label="Technologies"><li>React</li><li>Express</li><li>MySQL</li></ul>
           </div>
         </article>
-        <article class="project glass">
-          <div class="project-art vision"><span aria-hidden="true" class="vision-shape"></span><span>Computer vision coursework</span></div>
+        <article class="project">
+          <div class="project-art vision" aria-hidden="true"><i class="cluster"></i><i class="sample"></i></div>
           <div class="project-copy">
             <h3><a target="_blank" rel="noopener noreferrer" href="https://github.com/ChrisPengu/Animal-KNN">Animal-KNN <span aria-hidden="true">↗</span></a></h3>
             <p>A Python desktop app that classifies images into six animal categories. It extracts features with a CNN and uses K-NN for the final prediction</p>
             <ul class="tags" aria-label="Technologies"><li>Python</li><li>Tkinter</li><li>PyTorch</li><li>K-NN</li></ul>
           </div>
         </article>
-        <article class="project glass">
-          <div class="project-art chess"><span aria-hidden="true" class="chess-shape" lang="zh">車</span><span>Creative coding</span></div>
+        <article class="project">
+          <div class="project-art chess" aria-hidden="true"><i class="piece">車</i><i class="piece second">馬</i></div>
           <div class="project-copy">
             <h3><a target="_blank" rel="noopener noreferrer" href="https://github.com/ChrisPengu/Chuong-trinh-mo-phong-co-tuong-bang-Backtracking"><span lang="vi">Kỳ Thập</span> <span aria-hidden="true">↗</span></a></h3>
             <p>A Xiangqi game for the browser. I focused on legal moves, position evaluation, and backtracking for the computer player</p>
             <ul class="tags" aria-label="Technologies"><li>JavaScript</li><li>Canvas 2D</li><li>Backtracking</li></ul>
           </div>
         </article>
-        <article class="project glass">
-          <div class="project-art library"><span aria-hidden="true" class="book-shape"></span><span>Software testing coursework</span></div>
+        <article class="project">
+          <div class="project-art library" aria-hidden="true"><i class="volume"></i><i class="volume"></i><i class="volume"></i></div>
           <div class="project-copy">
             <h3><a target="_blank" rel="noopener noreferrer" href="https://github.com/ChrisPengu/Xay-dung-ung-dung-Web-quan-ly-thu-vien-cho-truong-EAUT">EAUT Library <span aria-hidden="true">↗</span></a></h3>
             <p>A team project that simulates library lending, renewals, and returns. It includes unit, integration, and system tests</p>
@@ -87,12 +87,12 @@
       </div>
     </section>
 
-    <section class="about wrap glass" id="about" aria-labelledby="about-title">
+    <section class="about wrap" id="about" aria-labelledby="about-title">
       <div>
         <h2 id="about-title">About me</h2>
         <p>Frontend is my favorite part of software development. I like refining the layout and the little details that make an interface easier to use. I’ve also worked on backend features and used relational databases to store and query application data</p>
         <p>Through university projects, I’ve worked in teams and helped coordinate tasks, keep track of progress, and bring everyone’s work together</p>
-        <p>Outside of software projects, I enjoy games like <cite>Honkai: Star Rail, Arknights: Endfield, Honkai Impact 3rd</cite> and work with 3D tools such as MikuMikuDance and Blender</p>
+        <p>Outside of software projects, I enjoy games like <cite>Honkai: Star Rail, Arknights: Endfield, Honkai Impact 3rd</cite> and work with MikuMikuDance and Blender. I also manage my YouTube, Facebook, and TikTok accounts</p>
       </div>
       <dl class="toolkit">
         <div><dt>Frontend</dt><dd>HTML, CSS, TypeScript, JavaScript, React, SvelteKit</dd></div>
